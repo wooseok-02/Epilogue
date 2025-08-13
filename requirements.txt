@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+aiosqlite   # SQLite 비동기 드라이버 (MySQL이면 aiomysql로 변경)
+pydantic
+python-dotenv
+
+#사용방법 : 명령어
+# python3 -m pip install -r requirments.txt
+
+# 설치 목록 저장
+#pip freeze > requirments.txt
